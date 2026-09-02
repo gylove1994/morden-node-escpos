@@ -5,4 +5,4 @@ contact_links:
     about: Please report security issues privately — do not file a public issue.
   - name: Contributing guide
     url: https://github.com/gylove1994/morden-escpos/blob/main/CONTRIBUTING.md
-    about: Setup, PR workflow, and license boundaries for this monorepo.
+    about: Setup, PR workflow, and contribution terms for this monorepo.

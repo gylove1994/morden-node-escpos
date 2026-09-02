@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Please check CONTRIBUTING.md and CONTEXT-MAP.md. Contributions are welcome everywhere; BSL-path code contributions mean you relinquish rights in that code (see CONTRIBUTING.md).
+        Please check CONTRIBUTING.md and CONTEXT-MAP.md.
   - type: dropdown
     id: area
     attributes:
@@ -16,7 +16,6 @@ body:
         - packages/ui
         - packages/jsonjoy-builder
         - apps/template-editor
-        - bsl-saas / other
         - docs / tooling
     validations:
       required: true

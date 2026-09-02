@@ -32,4 +32,4 @@ Please include:
 
 ## Scope notes
 
-This monorepo includes MIT drivers and BSL SaaS apps. Reports are welcome for any path. License boundaries do not reduce our interest in fixing security issues; they only affect how fixes may be published.
+Reports are welcome for any path in this MIT monorepo.

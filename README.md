@@ -7,7 +7,7 @@ Modern, type-safe ESC/POS tooling for Node.js and the browser.
 [![npm version](https://img.shields.io/npm/v/morden-node-escpos?logo=npm)](https://www.npmjs.com/package/morden-node-escpos)
 [![Lint](https://github.com/gylove1994/morden-escpos/actions/workflows/lint.yml/badge.svg)](https://github.com/gylove1994/morden-escpos/actions/workflows/lint.yml)
 [![Live demo](https://img.shields.io/badge/demo-Receipt_Studio-2563eb)](https://gylove1994.github.io/morden-escpos/)
-[![License](https://img.shields.io/badge/license-MIT_%2F_BUSL--1.1-blue)](./LICENSE)
+[![License](https://img.shields.io/badge/license-MIT-blue)](./LICENSE)
 
 This monorepo brings together a publishable ESC/POS printer driver, reusable UI
 packages, and **Receipt Studio**, a browser-based receipt template editor.
@@ -38,9 +38,6 @@ language directly:
 | --- | --- | --- |
 | [`packages/morden-node-escpos`](./packages/morden-node-escpos/README.md) | [`morden-node-escpos`](https://www.npmjs.com/package/morden-node-escpos) | Publishable Node.js and browser ESC/POS driver |
 | [`apps/template-editor`](./apps/template-editor/README.md) | Receipt Studio | Statically exported browser template editor |
-| [`apps/server`](./apps/server/README.md) | `@workspace/server` | BSL SaaS print-queue control plane (scaffold) |
-| [`apps/client-go`](./apps/client-go/README.md) | `@workspace/client-go` | BSL Go Printer Agent (TCP + protocol contract tests) |
-| [`apps/landing`](./apps/landing/README.md) | `@workspace/landing` | BSL marketing landing (pricing + license honesty) |
 | `packages/ui` | `@workspace/ui` | Shared application UI components |
 | [`packages/jsonjoy-builder`](./packages/jsonjoy-builder/README.md) | `jsonjoy-builder` | Upstream-derived visual JSON Schema editor |
 
@@ -69,7 +66,7 @@ documented in each package README.
 
 ## License
 
-This repository uses licenses by path. Driver, editor, and shared tooling paths
-are licensed under MIT; SaaS-only paths are licensed under BUSL-1.1 and convert
-to AGPL-3.0-or-later after their Change Date. See the authoritative
+This repository is licensed under the MIT License. See the
 [context map](./CONTEXT-MAP.md) and [license notice](./LICENSE).
+Modified upstream packages (e.g. `packages/jsonjoy-builder`) keep their
+upstream copyright notices in addition to ours.

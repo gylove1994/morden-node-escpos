@@ -123,6 +123,7 @@ export const Functional: Story = {
         name: "Destructive",
         colors: {
           default: "--destructive",
+          foreground: "--destructive-foreground",
         },
       },
     ],

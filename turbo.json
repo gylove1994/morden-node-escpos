@@ -6,23 +6,18 @@
         "^build"
       ],
       "outputs": [
-        "dist/**",
-        ".next/**",
-        "!.next/cache/**"
+        "dist/**"
       ]
     },
     "build-storybook": {
       "dependsOn": [
-        "^build-storybook"
+        "^build"
       ],
       "outputs": [
         "storybook-static/**"
       ]
     },
     "lint": {
-      "dependsOn": [
-        "^lint"
-      ],
       "outputs": []
     },
     "test": {
@@ -33,7 +28,7 @@
     },
     "typecheck": {
       "dependsOn": [
-        "^typecheck"
+        "^build"
       ],
       "outputs": []
     },

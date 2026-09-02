@@ -33,7 +33,6 @@ export default antfu({
     '**/src/lib/auth/**',
     '**/src/hooks/use-mobile.ts',
     '**/*.md/**',
-    '**/drizzle/meta/**',
   ],
   rules: {
     'style/no-tabs': [

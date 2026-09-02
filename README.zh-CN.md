@@ -7,7 +7,7 @@
 [![npm version](https://img.shields.io/npm/v/morden-node-escpos?logo=npm)](https://www.npmjs.com/package/morden-node-escpos)
 [![Lint](https://github.com/gylove1994/morden-escpos/actions/workflows/lint.yml/badge.svg)](https://github.com/gylove1994/morden-escpos/actions/workflows/lint.yml)
 [![在线体验](https://img.shields.io/badge/demo-Receipt_Studio-2563eb)](https://gylove1994.github.io/morden-escpos/)
-[![许可证](https://img.shields.io/badge/license-MIT_%2F_BUSL--1.1-blue)](./LICENSE)
+[![许可证](https://img.shields.io/badge/license-MIT-blue)](./LICENSE)
 
 本 monorepo 汇集了可发布的 ESC/POS 打印机驱动、可复用 UI 包，以及基于浏览器的
 小票模板编辑器 **Receipt Studio**。
@@ -33,8 +33,6 @@
 | --- | --- | --- |
 | [`packages/morden-node-escpos`](./packages/morden-node-escpos/README.zh-CN.md) | [`morden-node-escpos`](https://www.npmjs.com/package/morden-node-escpos) | 可发布的 Node.js 与浏览器 ESC/POS 驱动 |
 | [`apps/template-editor`](./apps/template-editor/README.zh-CN.md) | Receipt Studio | 静态导出的浏览器模板编辑器 |
-| [`apps/server`](./apps/server/README.md) | `@workspace/server` | BSL SaaS 打印队列控制面（脚手架） |
-| [`apps/landing`](./apps/landing/README.md) | `@workspace/landing` | BSL 营销落地页（定价与许可证说明） |
 | `packages/ui` | `@workspace/ui` | 共享应用 UI 组件 |
 | [`packages/jsonjoy-builder`](./packages/jsonjoy-builder/README.md) | `jsonjoy-builder` | 基于上游项目修改的可视化 JSON Schema 编辑器 |
 
@@ -62,6 +60,6 @@ pnpm typecheck
 
 ## 许可证
 
-本仓库按路径使用不同许可证。驱动、编辑器和共享工具路径采用 MIT；SaaS 专用路径采用
-BUSL-1.1，并在各自的 Change Date 后转换为 AGPL-3.0-or-later。权威说明请参阅
-[上下文映射](./CONTEXT-MAP.md)和[许可证声明](./LICENSE)。
+本仓库采用 MIT 许可证。请参阅[上下文映射](./CONTEXT-MAP.md)和
+[许可证声明](./LICENSE)。基于上游修改的包（例如 `packages/jsonjoy-builder`）
+在保留上游版权声明的同时附加我们的版权。

@@ -18,7 +18,6 @@ body:
         - packages/ui
         - packages/jsonjoy-builder
         - apps/template-editor
-        - bsl-saas / other
         - docs / tooling
     validations:
       required: true

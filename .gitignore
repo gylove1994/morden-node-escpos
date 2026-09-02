@@ -5,6 +5,7 @@ coverage
 .eslintcache
 .turbo
 .next
+.next-test
 out
 .vercel
 storybook-static

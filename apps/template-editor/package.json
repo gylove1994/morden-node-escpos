@@ -4,6 +4,7 @@
   "private": true,
   "scripts": {
     "build": "next build",
+    "predev": "pnpm --workspace-root exec turbo run build --filter=morden-node-escpos",
     "dev": "next dev --port 43127",
     "lint": "eslint .",
     "start": "next start",

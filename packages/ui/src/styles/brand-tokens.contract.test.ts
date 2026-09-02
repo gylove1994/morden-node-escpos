@@ -8,9 +8,8 @@ import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
 
 const stylesDir = path.dirname(fileURLToPath(import.meta.url));
-const repoRoot = path.resolve(stylesDir, '../../../..');
 
-/** Known-good literals from the pre-promotion landing brand (#40). */
+/** Known-good literals for the shared light brand. */
 const CANONICAL_LIGHT_PRIMARY = 'oklch(0.32 0.04 250)';
 const CANONICAL_LIGHT_ACCENT = 'oklch(0.55 0.14 155)';
 const CANONICAL_LIGHT_BACKGROUND = 'oklch(0.97 0.012 165)';
@@ -25,17 +24,24 @@ describe('shared light brand tokens', () => {
     expect(brandTokens).toContain(`--accent: ${CANONICAL_LIGHT_ACCENT}`);
     expect(brandTokens).toContain(`--background: ${CANONICAL_LIGHT_BACKGROUND}`);
     expect(brandTokens).toContain('@theme inline');
-  });
 
-  it('keeps landing free of a divergent brand token source of truth', () => {
-    const landingGlobals = readFileSync(
-      path.join(repoRoot, 'apps/landing/app/globals.css'),
-      'utf8',
-    );
-
-    expect(landingGlobals).toContain('@import "@workspace/ui/globals.css"');
-    expect(landingGlobals).not.toMatch(/--primary\s*:/);
-    expect(landingGlobals).not.toMatch(/--background\s*:/);
-    expect(landingGlobals).not.toMatch(/@theme\s+inline/);
+    // Full shadcn semantic set used by packages/ui components + design stories.
+    for (const token of [
+      '--destructive-foreground:',
+      '--chart-1:',
+      '--chart-5:',
+      '--sidebar:',
+      '--sidebar-accent:',
+      '--radius-xs:',
+      '--shadow-2xs:',
+      '--shadow-2xl:',
+      '--font-serif:',
+      '--font-mono:',
+      '--color-chart-1:',
+      '--color-sidebar:',
+      '--color-destructive-foreground:',
+    ]) {
+      expect(brandTokens).toContain(token);
+    }
   });
 });

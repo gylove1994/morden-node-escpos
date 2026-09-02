@@ -2,7 +2,12 @@
  * Copyright (c) 2026 morden-escpos-contributors
  * SPDX-License-Identifier: MIT
  *
- * Canonical light brand tokens (promoted from apps/landing). No dark mode.
+ * Canonical light brand tokens. No dark mode.
+ * Includes the full shadcn/ui semantic set consumed by packages/ui components
+ * and design stories (Color / Radius / Shadow / Typography).
+ *
+ * Note: @theme blocks MUST only contain custom properties (and @keyframes).
+ * Do not put comments inside @theme — asterisk-slash sequences end comments early.
  */
 
 :root {
@@ -12,6 +17,7 @@
   --card-foreground: var(--foreground);
   --popover: oklch(0.995 0.004 160);
   --popover-foreground: var(--foreground);
+
   --primary: oklch(0.32 0.04 250);
   --primary-foreground: oklch(0.98 0.01 160);
   --secondary: oklch(0.93 0.02 165);
@@ -21,15 +27,45 @@
   --accent: oklch(0.55 0.14 155);
   --accent-foreground: oklch(0.98 0.01 160);
   --destructive: oklch(0.55 0.2 25);
+  --destructive-foreground: oklch(0.98 0.01 160);
+
   --border: oklch(0.86 0.02 170);
   --input: oklch(0.86 0.02 170);
   --ring: oklch(0.55 0.14 155);
   --radius: 0.5rem;
+
+  --chart-1: oklch(0.55 0.14 155);
+  --chart-2: oklch(0.42 0.09 200);
+  --chart-3: oklch(0.32 0.04 250);
+  --chart-4: oklch(0.45 0.08 55);
+  --chart-5: oklch(0.48 0.11 155);
+
+  --sidebar: oklch(0.955 0.014 165);
+  --sidebar-foreground: oklch(0.22 0.03 250);
+  --sidebar-primary: oklch(0.32 0.04 250);
+  --sidebar-primary-foreground: oklch(0.98 0.01 160);
+  --sidebar-accent: oklch(0.90 0.03 165);
+  --sidebar-accent-foreground: oklch(0.22 0.03 250);
+  --sidebar-border: oklch(0.86 0.02 170);
+  --sidebar-ring: oklch(0.55 0.14 155);
+
   --ink: oklch(0.22 0.03 250);
   --paper: oklch(0.985 0.01 120);
   --queue: oklch(0.42 0.09 200);
   --license-mit: oklch(0.48 0.11 155);
   --license-bsl: oklch(0.45 0.08 55);
+
+  --elevation-2xs: 0 1px 0 0 oklch(0.22 0.03 250 / 0.03);
+  --elevation-xs: 0 1px 2px 0 oklch(0.22 0.03 250 / 0.05);
+  --elevation-sm: 0 1px 3px 0 oklch(0.22 0.03 250 / 0.08),
+    0 1px 2px -1px oklch(0.22 0.03 250 / 0.06);
+  --elevation-md: 0 4px 6px -1px oklch(0.22 0.03 250 / 0.08),
+    0 2px 4px -2px oklch(0.22 0.03 250 / 0.06);
+  --elevation-lg: 0 10px 15px -3px oklch(0.22 0.03 250 / 0.08),
+    0 4px 6px -4px oklch(0.22 0.03 250 / 0.06);
+  --elevation-xl: 0 20px 25px -5px oklch(0.22 0.03 250 / 0.08),
+    0 8px 10px -6px oklch(0.22 0.03 250 / 0.06);
+  --elevation-2xl: 0 25px 50px -12px oklch(0.22 0.03 250 / 0.18);
 }
 
 @theme inline {
@@ -48,18 +84,45 @@
   --color-accent: var(--accent);
   --color-accent-foreground: var(--accent-foreground);
   --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
   --color-border: var(--border);
   --color-input: var(--input);
   --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
   --color-ink: var(--ink);
   --color-paper: var(--paper);
   --color-queue: var(--queue);
   --color-license-mit: var(--license-mit);
   --color-license-bsl: var(--license-bsl);
-  --font-display: var(--font-display), ui-sans-serif, sans-serif;
-  --font-sans: var(--font-sans), ui-sans-serif, sans-serif;
+  --font-sans: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-display), ui-serif, Georgia, Cambria,
+    "Times New Roman", Times, serif;
+  --font-serif: ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+    "Liberation Mono", "Courier New", monospace;
+  --radius-xs: calc(var(--radius) - 6px);
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
   --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --shadow-2xs: var(--elevation-2xs);
+  --shadow-xs: var(--elevation-xs);
+  --shadow-sm: var(--elevation-sm);
+  --shadow-md: var(--elevation-md);
+  --shadow-lg: var(--elevation-lg);
+  --shadow-xl: var(--elevation-xl);
+  --shadow-2xl: var(--elevation-2xl);
 }

@@ -7,7 +7,7 @@ Node.js とブラウザー向けの、モダンで型安全な ESC/POS ツール
 [![npm version](https://img.shields.io/npm/v/morden-node-escpos?logo=npm)](https://www.npmjs.com/package/morden-node-escpos)
 [![Lint](https://github.com/gylove1994/morden-escpos/actions/workflows/lint.yml/badge.svg)](https://github.com/gylove1994/morden-escpos/actions/workflows/lint.yml)
 [![ライブデモ](https://img.shields.io/badge/demo-Receipt_Studio-2563eb)](https://gylove1994.github.io/morden-escpos/)
-[![ライセンス](https://img.shields.io/badge/license-MIT_%2F_BUSL--1.1-blue)](./LICENSE)
+[![ライセンス](https://img.shields.io/badge/license-MIT-blue)](./LICENSE)
 
 この monorepo は、公開可能な ESC/POS プリンタードライバー、再利用可能な UI
 パッケージ、ブラウザーベースのレシートテンプレートエディター
@@ -34,8 +34,6 @@ Node.js とブラウザー向けの、モダンで型安全な ESC/POS ツール
 | --- | --- | --- |
 | [`packages/morden-node-escpos`](./packages/morden-node-escpos/README.ja.md) | [`morden-node-escpos`](https://www.npmjs.com/package/morden-node-escpos) | 公開可能な Node.js / ブラウザー向け ESC/POS ドライバー |
 | [`apps/template-editor`](./apps/template-editor/README.ja.md) | Receipt Studio | 静的エクスポート対応のブラウザーテンプレートエディター |
-| [`apps/server`](./apps/server/README.md) | `@workspace/server` | BSL SaaS プリントキュー制御プレーン（スキャフォールド） |
-| [`apps/landing`](./apps/landing/README.md) | `@workspace/landing` | BSL マーケティングランディング（価格とライセンス説明） |
 | `packages/ui` | `@workspace/ui` | 共有アプリケーション UI コンポーネント |
 | [`packages/jsonjoy-builder`](./packages/jsonjoy-builder/README.md) | `jsonjoy-builder` | 上流プロジェクトを基に変更したビジュアル JSON Schema エディター |
 
@@ -63,6 +61,6 @@ pnpm typecheck
 
 ## ライセンス
 
-このリポジトリでは、パスごとに異なるライセンスを適用します。ドライバー、エディター、共有ツールのパスは MIT、
-SaaS 専用パスは BUSL-1.1 で、各 Change Date 後に AGPL-3.0-or-later へ移行します。
-正式な対応関係は[コンテキストマップ](./CONTEXT-MAP.md)と[ライセンス通知](./LICENSE)を参照してください。
+このリポジトリは MIT ライセンスです。[コンテキストマップ](./CONTEXT-MAP.md)と
+[ライセンス通知](./LICENSE)を参照してください。上流から派生したパッケージ
+（例: `packages/jsonjoy-builder`）は、上流の著作権表示に加えて当プロジェクトの表示を保持します。

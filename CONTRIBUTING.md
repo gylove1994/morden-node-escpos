@@ -1,6 +1,6 @@
 # Contributing
 
-Thanks for helping improve this project. This monorepo hosts **MIT** ESC/POS drivers and tooling alongside **BSL** SaaS apps. Please read this guide before opening an issue or pull request.
+Thanks for helping improve this project. This monorepo hosts MIT-licensed ESC/POS drivers and tooling. Please read this guide before opening an issue or pull request.
 
 ## Code of conduct
 
@@ -8,7 +8,7 @@ Participation is governed by our [Code of Conduct](./CODE_OF_CONDUCT.md).
 
 ## Contributions are welcome everywhere
 
-Contributions to **any** part of this repository are welcome — MIT drivers, shared tooling, docs, and BSL SaaS paths alike.
+Contributions to **any** part of this repository are welcome — drivers, shared tooling, the template editor, and docs.
 
 Path → license mapping lives in [`CONTEXT-MAP.md`](./CONTEXT-MAP.md):
 
@@ -16,21 +16,10 @@ Path → license mapping lives in [`CONTEXT-MAP.md`](./CONTEXT-MAP.md):
 | ---- | ------- |
 | `packages/morden-node-escpos`, `packages/ui`, `apps/template-editor`, and other **mit-drivers** paths | MIT |
 | `packages/jsonjoy-builder` (modified upstream) | MIT (keep upstream copyright; see [File headers](#file-headers--licenses)) |
-| `apps/server`, `apps/client-*`, `apps/landing`, and other **bsl-saas** paths | BSL 1.1 (see root [`LICENSE`](./LICENSE)) |
 
 ### Contribution terms (read before you submit)
 
-By opening a pull request, you agree to the following for the code (and related material) you submit:
-
-1. **MIT paths (`mit-drivers`)** — You license your contribution under the **MIT License**. It may be attributed to `morden-escpos-contributors` and redistributed with the rest of that MIT code.
-2. **BSL paths (`bsl-saas`)** — You **relinquish your rights** in that contribution to the BSL copyright holder, **GYlove1994 \<gylove1994@acgsteps.com\>**. In practice this means:
-   - you assign / waive any copyright and related claims in the contributed material to that holder;
-   - the contribution is treated as owned under the BSL copyright notice (`Copyright (c) YEAR GYlove1994 <gylove1994@acgsteps.com>`);
-   - you do **not** retain a separate copyright interest in that BSL contribution, and you do not expect dual ownership or an MIT-style grant back for that code.
-3. **Mixed PRs** — If a single PR touches both contexts, the MIT terms apply to the MIT-path files and the BSL relinquishment applies to the BSL-path files.
-4. **If you cannot agree** — Do not contribute to BSL paths. You may still contribute to MIT paths under term (1), or open an issue to discuss alternatives.
-
-Submitting a PR that changes files under a **bsl-saas** path is an explicit acceptance of term (2) for those changes.
+By opening a pull request, you agree that you license your contribution under the **MIT License**. It may be attributed to `morden-escpos-contributors` and redistributed with the rest of this MIT code.
 
 ## Getting started
 
@@ -101,11 +90,8 @@ Summary:
 
 - **First-party MIT** — `Copyright (c) YEAR morden-escpos-contributors` + `SPDX-License-Identifier: MIT`
 - **Modified upstream MIT** — keep upstream copyright line(s), then add `morden-escpos-contributors`
-- **BSL SaaS** — `Copyright (c) YEAR GYlove1994 <gylove1994@acgsteps.com>` + `SPDX-License-Identifier: BUSL-1.1`
 
 Licensing of your contribution is governed by [Contribution terms](#contribution-terms-read-before-you-submit) above.
-
-Do **not** move MIT (including upstream-derived) code into BSL paths without an explicit maintainer decision — that would reclassify the code under BSL terms and the BSL relinquishment rule.
 
 ## Modified upstream packages
 
