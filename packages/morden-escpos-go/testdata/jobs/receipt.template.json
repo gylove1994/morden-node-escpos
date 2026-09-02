@@ -1,0 +1,21 @@
+{
+  "name": "订单打印",
+  "config": { "encoding": "GB18030", "width": 48 },
+  "inputs": {
+    "type": "object",
+    "required": ["orderNumber", "total"],
+    "properties": {
+      "orderNumber": { "type": "string" },
+      "date": { "type": "string" },
+      "cashier": { "type": "string" },
+      "total": { "type": "number" }
+    }
+  },
+  "commands": [
+    { "type": "align", "value": "ct" },
+    { "type": "text", "content": "*** 购物小票 ***" },
+    { "type": "text", "content": "订单号: {{orderNumber}}" },
+    { "type": "text", "content": "合计: ¥{{total}}" },
+    { "type": "cut" }
+  ]
+}

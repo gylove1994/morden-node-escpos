@@ -22,10 +22,12 @@ This monorepo is MIT-licensed:
 │   ├── morden-node-escpos/                ← mit-drivers (primary)
 │   │   ├── CONTEXT.md
 │   │   └── docs/adr/
+│   ├── morden-escpos-go/                  ← MIT Go ESC/POS driver
 │   ├── jsonjoy-builder/                   ← MIT (modified upstream)
 │   └── ui/                                ← MIT
 └── apps/
-    └── template-editor/                   ← MIT
+    ├── template-editor/                   ← MIT
+    └── print-webhook/                     ← MIT USB webhook printer
 ```
 
 License rules of thumb:

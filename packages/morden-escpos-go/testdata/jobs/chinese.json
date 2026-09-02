@@ -1,0 +1,10 @@
+{
+  "config": { "encoding": "GB18030", "width": 48 },
+  "commands": [
+    { "type": "text", "content": "合计: ¥17.5" },
+    { "type": "drawLine" },
+    { "type": "qrcode", "content": "https://example.com", "level": "M", "size": 6 },
+    { "type": "barcode", "code": 123456789012, "barcodeType": "EAN13", "options": { "width": 2, "height": 80, "position": "blw", "font": "a" } },
+    { "type": "cut" }
+  ]
+}

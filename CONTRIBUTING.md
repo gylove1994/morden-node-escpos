@@ -14,7 +14,7 @@ Path → license mapping lives in [`CONTEXT-MAP.md`](./CONTEXT-MAP.md):
 
 | Area | License |
 | ---- | ------- |
-| `packages/morden-node-escpos`, `packages/ui`, `apps/template-editor`, and other **mit-drivers** paths | MIT |
+| `packages/morden-node-escpos`, `packages/morden-escpos-go`, `packages/ui`, `apps/template-editor`, `apps/print-webhook`, and other **mit-drivers** paths | MIT |
 | `packages/jsonjoy-builder` (modified upstream) | MIT (keep upstream copyright; see [File headers](#file-headers--licenses)) |
 
 ### Contribution terms (read before you submit)
@@ -27,6 +27,7 @@ Requirements:
 
 - Node.js 22+ (or the version expected by the workspace tooling)
 - [pnpm](https://pnpm.io/) 10.x (see `packageManager` in root `package.json`)
+- Go 1.24+ for `packages/morden-escpos-go` and `apps/print-webhook`
 
 ```bash
 pnpm install
@@ -60,7 +61,7 @@ Security vulnerabilities: **do not** file a public issue. See [SECURITY.md](./SE
 2. Create a focused branch (`fix/…`, `feat/…`, `docs/…`).
 3. Make a small, reviewable change. Prefer one concern per PR.
 4. Add or update tests when behavior changes.
-5. Ensure `pnpm lint`, `pnpm typecheck`, and `pnpm test` pass locally.
+5. Ensure `pnpm lint`, `pnpm typecheck`, and `pnpm test` pass locally. Go changes also need `go test ./packages/morden-escpos-go` and `go test ./apps/print-webhook/internal/...`.
 6. Open a PR against `main` using the PR template.
 
 ### Commit messages

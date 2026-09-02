@@ -37,13 +37,16 @@ language directly:
 | Path | Package | Purpose |
 | --- | --- | --- |
 | [`packages/morden-node-escpos`](./packages/morden-node-escpos/README.md) | [`morden-node-escpos`](https://www.npmjs.com/package/morden-node-escpos) | Publishable Node.js and browser ESC/POS driver |
+| [`packages/morden-escpos-go`](./packages/morden-escpos-go/README.md) | Go ESC/POS driver | MIT Go driver with the same JSON job contract |
+| [`apps/print-webhook`](./apps/print-webhook/README.md) | print-webhook | Self-hosted USB webhook that prints a local template |
 | [`apps/template-editor`](./apps/template-editor/README.md) | Receipt Studio | Statically exported browser template editor |
 | `packages/ui` | `@workspace/ui` | Shared application UI components |
 | [`packages/jsonjoy-builder`](./packages/jsonjoy-builder/README.md) | `jsonjoy-builder` | Upstream-derived visual JSON Schema editor |
 
 ## Development
 
-Requirements: Node.js 22 or later and pnpm 10.x.
+Requirements: Node.js 22 or later and pnpm 10.x. Go 1.24+ is required for
+the Go driver and `print-webhook`.
 
 ```bash
 pnpm install

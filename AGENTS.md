@@ -30,7 +30,7 @@ Every source file *MUST* start with a license header that matches its context in
 
 | Context | SPDX | Paths (see `CONTEXT-MAP.md`) |
 | ------- | ---- | ---------------------------- |
-| **mit-drivers** | `MIT` | `packages/morden-node-escpos`, `packages/jsonjoy-builder`, `packages/ui`, `apps/template-editor`, future Go driver libs |
+| **mit-drivers** | `MIT` | `packages/morden-node-escpos`, `packages/morden-escpos-go`, `packages/jsonjoy-builder`, `packages/ui`, `apps/template-editor`, `apps/print-webhook` |
 
 #### Required fields
 

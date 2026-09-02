@@ -1,0 +1,21 @@
+[Unit]
+Description=ESC/POS USB print webhook
+Documentation=https://github.com/gylove1994/morden-escpos/tree/main/apps/print-webhook
+After=network-online.target
+Wants=network-online.target
+StartLimitBurst=5
+StartLimitIntervalSec=60
+
+[Service]
+Type=simple
+EnvironmentFile=/etc/print-webhook/env
+ExecStart=/usr/local/bin/print-webhook
+Restart=on-failure
+RestartSec=5
+# USB printers often need the lp group.
+SupplementaryGroups=lp
+PrivateTmp=true
+NoNewPrivileges=true
+
+[Install]
+WantedBy=multi-user.target

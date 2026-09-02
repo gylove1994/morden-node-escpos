@@ -1,0 +1,19 @@
+{
+  "commands": [
+    { "type": "hardware", "value": "init" },
+    { "type": "align", "value": "lt" },
+    { "type": "font", "family": "a" },
+    { "type": "spacing", "value": 1 },
+    { "type": "lineSpace", "value": 30 },
+    { "type": "cashdraw", "pin": 2 },
+    { "type": "beep", "times": 2, "duration": 2 },
+    { "type": "color", "value": 0 },
+    { "type": "reverseColors", "reverse": true },
+    { "type": "pureText", "content": "AB" },
+    { "type": "reverseColors", "reverse": false },
+    { "type": "newLine" },
+    { "type": "control", "value": "lf" },
+    { "type": "marginLeft", "size": 2 },
+    { "type": "starFullCut" }
+  ]
+}

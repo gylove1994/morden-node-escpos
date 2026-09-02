@@ -15,3 +15,4 @@ storybook-static
 .env.*
 !.env.example
 apps/template-editor/scripts/repro-slate-path.mjs
+apps/print-webhook/bin/

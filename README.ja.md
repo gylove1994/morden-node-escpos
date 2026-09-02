@@ -33,13 +33,15 @@ Node.js とブラウザー向けの、モダンで型安全な ESC/POS ツール
 | パス | パッケージ | 用途 |
 | --- | --- | --- |
 | [`packages/morden-node-escpos`](./packages/morden-node-escpos/README.ja.md) | [`morden-node-escpos`](https://www.npmjs.com/package/morden-node-escpos) | 公開可能な Node.js / ブラウザー向け ESC/POS ドライバー |
+| [`packages/morden-escpos-go`](./packages/morden-escpos-go/README.md) | Go ESC/POS ドライバー | 同じ JSON ジョブ契約の MIT Go ドライバー |
+| [`apps/print-webhook`](./apps/print-webhook/README.md) | print-webhook | ローカルテンプレートを USB 印刷するセルフホスト webhook |
 | [`apps/template-editor`](./apps/template-editor/README.ja.md) | Receipt Studio | 静的エクスポート対応のブラウザーテンプレートエディター |
 | `packages/ui` | `@workspace/ui` | 共有アプリケーション UI コンポーネント |
 | [`packages/jsonjoy-builder`](./packages/jsonjoy-builder/README.md) | `jsonjoy-builder` | 上流プロジェクトを基に変更したビジュアル JSON Schema エディター |
 
 ## 開発
 
-要件：Node.js 22 以降、pnpm 10.x。
+要件：Node.js 22 以降、pnpm 10.x。Go ドライバーと `print-webhook` には Go 1.24+ が必要です。
 
 ```bash
 pnpm install

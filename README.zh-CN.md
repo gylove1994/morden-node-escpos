@@ -32,13 +32,15 @@
 | 路径 | 包 | 用途 |
 | --- | --- | --- |
 | [`packages/morden-node-escpos`](./packages/morden-node-escpos/README.zh-CN.md) | [`morden-node-escpos`](https://www.npmjs.com/package/morden-node-escpos) | 可发布的 Node.js 与浏览器 ESC/POS 驱动 |
+| [`packages/morden-escpos-go`](./packages/morden-escpos-go/README.md) | Go ESC/POS 驱动 | 与 JSON 作业合同对齐的 MIT Go 驱动 |
+| [`apps/print-webhook`](./apps/print-webhook/README.md) | print-webhook | 自托管 USB webhook，按本地模板出纸 |
 | [`apps/template-editor`](./apps/template-editor/README.zh-CN.md) | Receipt Studio | 静态导出的浏览器模板编辑器 |
 | `packages/ui` | `@workspace/ui` | 共享应用 UI 组件 |
 | [`packages/jsonjoy-builder`](./packages/jsonjoy-builder/README.md) | `jsonjoy-builder` | 基于上游项目修改的可视化 JSON Schema 编辑器 |
 
 ## 开发
 
-环境要求：Node.js 22 或更高版本，以及 pnpm 10.x。
+环境要求：Node.js 22 或更高版本，以及 pnpm 10.x。Go 驱动和 `print-webhook` 需要 Go 1.24+。
 
 ```bash
 pnpm install

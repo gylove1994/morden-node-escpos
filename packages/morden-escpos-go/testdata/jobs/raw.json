@@ -1,0 +1,5 @@
+{
+  "commands": [
+    { "type": "raw", "data": "1b 40 48 69 0a" }
+  ]
+}

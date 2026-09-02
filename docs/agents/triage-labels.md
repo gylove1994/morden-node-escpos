@@ -35,6 +35,8 @@ Area labels are **orthogonal** to state and category. They mark which package or
 | Label in our tracker           | Paths                                              | Notes                                      |
 | ------------------------------ | -------------------------------------------------- | ------------------------------------------ |
 | `area:morden-node-escpos`      | `packages/morden-node-escpos`                      | Primary MIT ESC/POS driver library         |
+| `area:morden-escpos-go`        | `packages/morden-escpos-go`                        | MIT Go ESC/POS driver library              |
+| `area:print-webhook`           | `apps/print-webhook`                               | Self-hosted USB webhook print service      |
 | `area:jsonjoy-builder`         | `packages/jsonjoy-builder`                         | JSON schema / form builder (MIT upstream)  |
 | `area:ui`                      | `packages/ui`                                      | Shared UI package                          |
 | `area:template-editor`         | `apps/template-editor`                             | MIT template editor app                    |

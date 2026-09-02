@@ -1,0 +1,18 @@
+[Unit]
+Description=ESC/POS USB print webhook
+Documentation=https://github.com/gylove1994/morden-escpos/tree/main/apps/print-webhook
+After=default.target
+StartLimitBurst=5
+StartLimitIntervalSec=60
+
+[Service]
+Type=simple
+EnvironmentFile=%h/.config/print-webhook/env
+ExecStart=%h/.local/bin/print-webhook
+Restart=on-failure
+RestartSec=5
+PrivateTmp=true
+NoNewPrivileges=true
+
+[Install]
+WantedBy=default.target
